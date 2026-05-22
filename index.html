@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="media/favicon.svg">
+  <title>Your Name — Web Developer & Designer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav>
+    <div class="nav-logo">YN<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-cta"><a href="#contact">Hire me</a></button>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <div class="hero">
+    <div class="hero-tag">
+      <span class="dot"></span> Open to freelance work
+    </div>
+    <h1>
+      Web Dev &amp; Python<br>
+      <span class="line2">+ Designer.</span>
+    </h1>
+    <p>I build websites with HTML, CSS, JS &amp; Bootstrap, write Python scripts, and design clean visuals using AI &amp; Canva.</p>
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="document.getElementById('work').scrollIntoView({behavior:'smooth'})">View my work ↓</button>
+      <button class="btn-secondary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get in touch</button>
+    </div>
+  </div>
+
+  <!-- ── Skills Bar ── -->
+  <div class="skills-bar">
+    <span style="font-size:0.78rem;color:var(--muted);font-weight:500;margin-right:0.5rem;">SKILLS</span>
+    <div class="skill-chip py"><span></span> HTML &amp; CSS</div>
+    <div class="skill-chip py"><span></span> JavaScript</div>
+    <div class="skill-chip py"><span></span> Bootstrap</div>
+    <div class="skill-chip py"><span></span> Python</div>
+    <div class="skill-chip"><span></span> Canva</div>
+    <div class="skill-chip"><span></span> AI Design</div>
+    <div class="skill-chip"><span></span> Graphic Design</div>
+  </div>
+
+  <!-- ── Projects ── -->
+  <section id="work">
+    <div class="section-label">Selected Work</div>
+    <div class="section-title">Projects</div>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="card-thumb py">
+          <div class="card-icon">🌐</div>
+          <span class="card-tag tag-py">Web Dev</span>
+        </div>
+        <div class="card-body">
+          <h3>Currency Converter</h3>
+          <p>A Currency Converter page to find exchange rate built with HTML, CSS, Bootstrap and JavaScript.</p>
+        </div>
+        <div class="card-footer">
+          <div class="card-tech">
+            <span class="tech-badge">HTML</span>
+            <span class="tech-badge">CSS</span>
+            <span class="tech-badge">JS</span>
+          </div>
+          <a href="https://webmanwork.github.io/Currency-Converter/" class="view-link">View →</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="card-thumb gd">
+          <div class="card-icon">🎨</div>
+          <span class="card-tag tag-gd">Design</span>
+        </div>
+        <div class="card-body">
+          <h3>Brand Identity Pack</h3>
+          <p>Logo, color palette, typography and social media templates designed in Canva with AI assistance.</p>
+        </div>
+        <div class="card-footer">
+          <div class="card-tech">
+            <span class="tech-badge">Canva</span>
+            <span class="tech-badge">AI Design</span>
+          </div>
+          <a href="#" class="view-link">View →</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="card-thumb py">
+          <div class="card-icon">🤖</div>
+          <span class="card-tag tag-py">Python</span>
+        </div>
+        <div class="card-body">
+          <h3>Python Automation Script</h3>
+          <p>A Python command-line tool that reads a CSV file and automatically imports all data into a MySQL database.
+            It detects column types automatically and can create the table on the fly.</p>
+        </div>
+        <div class="card-footer">
+          <div class="card-tech">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">mysql</span>
+            <span class="tech-badge">csv</span>
+          </div>
+          <a href="https://github.com/WebManWork/CSV-MySQL-Importer" class="view-link">View →</a>
+        </div>
+      </div>
+
+      <!-- <div class="project-card">
+        <div class="card-thumb gd">
+          <div class="card-icon">📱</div>
+          <span class="card-tag tag-gd">Design</span>
+        </div>
+        <div class="card-body">
+          <h3>Social Media Kit</h3>
+          <p>Instagram post templates — stories, carousels and highlight covers for a small business brand.</p>
+        </div>
+        <div class="card-footer">
+          <div class="card-tech">
+            <span class="tech-badge">Canva</span>
+            <span class="tech-badge">AI Tools</span>
+          </div>
+          <a href="#" class="view-link">View →</a>
+        </div>
+      </div> -->
+
+    </div>
+  </section>
+
+  <!-- ── About ── -->
+  <section id="about" class="about-section">
+    <div class="section-label">About me</div>
+    <div class="section-title">Who I am</div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I'm Ritesh Kumar, a freelance web developer and designer. I build websites using <strong>HTML, CSS, JavaScript and Bootstrap</strong>, write Python scripts to automate tasks, and design visuals using <strong>Canva and AI tools</strong>.</p>
+        <p>I help small businesses get online with clean, responsive websites and create designs that stand out on social media. I bring both the technical and creative side to every project.</p>
+        <p>Currently open for new projects — websites, automation scripts, or graphic design work.</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-num orange">5+</div>
+          <div class="stat-label">Projects completed</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num purple">2</div>
+          <div class="stat-label">Core skill sets</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num orange">₹0</div>
+          <div class="stat-label">Startup cost for clients</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num purple">24h</div>
+          <div class="stat-label">Response time</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Contact ── -->
+  <section id="contact">
+    <div class="section-label">Get in touch</div>
+    <div class="section-title">Let's work together</div>
+    <div class="contact-box">
+      <p>Need a website, a Python script, or a fresh design? I'd love to hear about your project — let's build something together.</p>
+      <div class="contact-links">
+        <a href="https://mail.google.com/mail/?view=cm&to=ritesh8134kumar@email.com" class="contact-btn primary">✉ Email me</a>
+        <a href="https://www.linkedin.com/in/ritesh-kumar-088391267/" class="contact-btn">💼 LinkedIn</a>
+        <a href="https://github.com/WebManWork/" class="contact-btn">🐙 GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <span>© 2026 Ritesh Kumar</span>
+    <span>Built with care · Gujarat, India</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
